@@ -1,6 +1,6 @@
 {
   "source": "parkrun 2305995",
-  "lastUpdated": "2026-12-19 16:08:05 UTC",
+  "lastUpdated": "2026-12-27 17:44:40 UTC",
   "data": [
     {
       "role": "Timekeeper",
@@ -16,7 +16,7 @@
     },
     {
       "role": "Barcode Scanning",
-      "occasions": 91
+      "occasions": 93
     },
     {
       "role": "Post-event Close Down",
@@ -48,7 +48,7 @@
     },
     {
       "role": "Total Credits",
-      "occasions": 154
+      "occasions": 156
     }
   ]
 }
